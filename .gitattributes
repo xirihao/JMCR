@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.png binary
+*.pdf binary
+*.mp4 binary
+jmcr/_vendor/unet/unet_parts.py -text
+jmcr/_vendor/unet/LICENSE -text
+*.pt binary
+licenses/ultralytics-AGPL-3.0.txt -text
